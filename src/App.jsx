@@ -15,10 +15,7 @@ function App() {
     <>
        <Routes>
   <Route path="/" element={<Layout />}>
-    
     <Route index element={<Home />} />
-    <Route path="Login" element={<Login/>} />
-    <Route path="Registration" element={<Registration />} />
     <Route path="/contact" element={<Contact />} />
     <Route path="/hire-me" element={<HireMe />} />
     
